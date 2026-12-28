@@ -15,7 +15,7 @@ Company and client projects. Source code is private; live sites are linked where
 | **Clinical Documentation Platform** | AI-assisted clinical documentation for doctors, web and mobile | React, TypeScript, React Native, Node.js, PostgreSQL, Azure AI Foundry |
 | **NeuroICU Patient Management** | Electronic records for neuro-ICU teams with HL7 FHIR and DICOM integration | React, Material UI, Express.js, PostgreSQL |
 | **[archiwiz.com](https://archiwiz.com) · [archiwizbuild.com](https://archiwizbuild.com) · [safesolutionsconsultants.com](https://safesolutionsconsultants.com)** | Live business sites for companies in the US and Pakistan | Next.js |
-| **[maktaba-e-ilmiya.com](https://www.maktaba-e-ilmiya.com)** | Live online store with catalog, cart and user accounts | Next.js |
+| **[maktaba-e-ilmiya.com](https://www.maktabailmiya.com)** | Live online store with catalog, cart and user accounts | Next.js |
 
 ## Public projects
 
